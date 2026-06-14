@@ -1,0 +1,22 @@
+{
+  "name": "bookingportal-github-workflow",
+  "version": "1.0.0",
+  "description": "github workflow setup handson",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ayyappakulli/bookingportal-github-workflow.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ayyappakulli/bookingportal-github-workflow/issues"
+  },
+  "homepage": "https://github.com/ayyappakulli/bookingportal-github-workflow#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.9.3"
+  }
+}
